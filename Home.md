@@ -3,4 +3,4 @@ Presso la scuola Jean Monnet di Mariano Comense è possibile richiedere una lezi
 
 OBIETTIVO: Realizzare un'applicazione android che consenta ad alunni e responsabili di effettuare una prenotazione presso la scuola.
 
-Documento fornito dalla referente per l'orientamento che descrive in modo più dettagliato l'[[obiettivo]].
+Documento fornito dalla referente per l'orientamento che descrive in modo più dettagliato l' [[obiettivo]].
