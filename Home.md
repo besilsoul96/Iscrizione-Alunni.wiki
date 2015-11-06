@@ -5,4 +5,4 @@ OBIETTIVO: Realizzare un'applicazione android che consenta ad alunni e responsab
 
 Documento fornito dalla referente per l'orientamento che descrive in modo più dettagliato l' [[obiettivo]].
 
-Da qui può accedere alla [[documentazione]].
+Da qui si può accedere alla [[documentazione]].
