@@ -13,10 +13,10 @@ Documento fornito dalla referente per l'orientamento che descrive in modo più d
 # DOCUMENTAZIONE GRUPPO:
 
 #   - Casi d'uso:
-Clicca [qui](https://www.dropbox.com/sh/tdewboniqrjnj8d/AAB0yJl2OGmf2dMdn7uAtHC7a?dl=0) per visualizzare il diagramma
+Clicca [qui](https://www.dropbox.com/s/topbolazgbxsy1b/Casi%20d%27uso.PNG?dl=0) per visualizzare il diagramma
 
 #   - Diagramma er
-Clicca [qui](https://www.dropbox.com/sh/tdewboniqrjnj8d/AAB0yJl2OGmf2dMdn7uAtHC7a?dl=0) per visualizzare il diagramma
+Clicca [qui](https://www.dropbox.com/s/ublrdf1emwvcu9t/DiagrammaER.jpg?dl=0) per visualizzare il diagramma
 
 
 Da qui si può accedere alla [[documentazione]].
