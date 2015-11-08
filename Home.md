@@ -13,10 +13,16 @@ Documento fornito dalla referente per l'orientamento che descrive in modo più d
 # DOCUMENTAZIONE GRUPPO:
 
 #   - Casi d'uso:
-Clicca [qui](https://www.dropbox.com/s/topbolazgbxsy1b/Casi%20d%27uso.PNG?dl=0) per visualizzare il diagramma
+Clicca [qui](https://www.dropbox.com/s/topbolazgbxsy1b/Casi%20d%27uso.PNG?dl=0) per visualizzare il diagramma.
 
-#   - Diagramma er
-Clicca [qui](https://www.dropbox.com/s/ublrdf1emwvcu9t/DiagrammaER.jpg?dl=0) per visualizzare il diagramma
+#   - Diagramma er:
+Clicca [qui](https://www.dropbox.com/s/ublrdf1emwvcu9t/DiagrammaER.jpg?dl=0) per visualizzare il diagramma.
 
+#   - Abbozzo interfaccia:
+Clicca  per visualizzare la probabile interfaccia.
+
+#   - Identificazione attività:
+
+---
 
 Da qui si può accedere alla [[documentazione]].
