@@ -1,7 +1,11 @@
-# DESCRIZIONE
-Presso la scuola Jean Monnet di Mariano Comense è possibile richiedere una lezione per i ragazzi delle scuole medie inferiori.
+# TITOLO:
+Iscrizione Alunni.
 
-# OBIETTIVO: Realizzare un'applicazione android che consenta ad alunni e responsabili di effettuare una prenotazione presso la scuola.
+# DESCRIZIONE:
+Presso la scuola Jean Monnet di Mariano Comense, in determinate date, i ragazzi di classe terza delle scuole medie inferiori possono assistere alle lezioni.
+
+# OBIETTIVO: 
+Realizzare un'applicazione android che consenta ai genitori degli alunni e responsabili scolastici di effettuare una prenotazione presso la scuola ospitante.
 
 Documento fornito dalla referente per l'orientamento che descrive in modo più dettagliato l' [[obiettivo]].
 
