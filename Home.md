@@ -13,7 +13,7 @@ Documento fornito dalla referente per l'orientamento che descrive in modo più d
 # DOCUMENTAZIONE GRUPPO:
 
 #   -Casi d'uso:
-https://drive.google.com/open?id=0By5a18HdJQaqXzBIdW1fNG4tSm8
+![](https://drive.google.com/open?id=0By5a18HdJQaqXzBIdW1fNG4tSm8)
 
 
 Da qui si può accedere alla [[documentazione]].
