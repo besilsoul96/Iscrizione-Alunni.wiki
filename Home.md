@@ -12,7 +12,8 @@ Documento fornito dalla referente per l'orientamento che descrive in modo più d
 
 # DOCUMENTAZIONE GRUPPO:
 
-#`&nbsp`-Casi d'uso:
+#   -Casi d'uso:
 ![](https://www.dropbox.com/s/y9g07wgxxebvejh/Casi%20d%27uso.PNG?dl=0)
+
 
 Da qui si può accedere alla [[documentazione]].
