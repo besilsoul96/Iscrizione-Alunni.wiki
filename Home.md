@@ -10,5 +10,5 @@ Realizzare un'applicazione su piattaforma Android che consenta agli accompagnato
 # DOCUMENTAZIONE COMMITTENTE: 
 Documento fornito dalla referente per l'orientamento che descrive in modo più dettagliato l' [[obiettivo]].
 
-
+# DOCUMENTAZIONE GRUPPO:
 Da qui si può accedere alla [[documentazione]].
