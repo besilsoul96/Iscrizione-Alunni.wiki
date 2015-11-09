@@ -19,7 +19,7 @@ Clicca [qui](https://www.dropbox.com/s/topbolazgbxsy1b/Casi%20d%27uso.PNG?dl=0) 
 Clicca [qui](https://www.dropbox.com/s/ublrdf1emwvcu9t/DiagrammaER.jpg?dl=0) per visualizzare il diagramma.
 
 #   - Abbozzo interfaccia:
-Clicca  per visualizzare la probabile interfaccia.
+Clicca [qui](https://www.dropbox.com/s/sqjx0kg8ryurm1o/Senza%20nome%201.pdf?dl=0) per visualizzare la probabile interfaccia.
 
 #   - Identificazione attività:
 
