@@ -14,6 +14,7 @@ Documento fornito dalla referente per l'orientamento che descrive in modo più d
 
 #   - Casi d'uso:
 Clicca [qui](https://www.dropbox.com/s/topbolazgbxsy1b/Casi%20d%27uso.PNG?dl=0) per visualizzare il diagramma.
+Clicca  per visualizzare la spiegazione.
 
 #   - Diagramma er:
 Clicca [qui](https://www.dropbox.com/s/ublrdf1emwvcu9t/DiagrammaER.jpg?dl=0) per visualizzare il diagramma.
