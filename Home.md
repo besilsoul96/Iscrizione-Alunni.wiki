@@ -23,6 +23,8 @@ Clicca [qui](https://www.dropbox.com/s/ublrdf1emwvcu9t/DiagrammaER.jpg?dl=0) per
 #   - Abbozzo interfaccia:
 Clicca [qui](https://www.dropbox.com/s/sqjx0kg8ryurm1o/Senza%20nome%201.pdf?dl=0) per visualizzare la probabile interfaccia.
 
+Clicca [qui](https://www.dropbox.com/s/1ypui6tvbzl0owp/schematico.jpg?dl=0) per visualizzare le probabili classi(da rifinire con attributi e metodi).
+
 #   - Identificazione attività:
 
 
