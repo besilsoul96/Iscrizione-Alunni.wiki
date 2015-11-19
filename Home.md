@@ -13,7 +13,7 @@ Documento fornito dalla referente per l'orientamento che descrive in modo più d
 # DOCUMENTAZIONE GRUPPO:
 
 #   - Casi d'uso:
-Clicca [qui](https://www.dropbox.com/sh/tdewboniqrjnj8d/AAB0yJl2OGmf2dMdn7uAtHC7a?dl=0) per visualizzare il diagramma.
+Clicca [qui](https://www.dropbox.com/s/topbolazgbxsy1b/Casi%20d%27uso.PNG?dl=0) per visualizzare il diagramma.
 
 Clicca [qui](https://www.dropbox.com/s/3vp8t9qirazcwv9/casi%20d%27uso%20basile.docx?dl=0) per visualizzare la spiegazione.
 
