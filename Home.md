@@ -15,7 +15,7 @@ Documento fornito dalla referente per l'orientamento che descrive in modo più d
 #   - Casi d'uso:
 Clicca [qui](https://www.dropbox.com/s/topbolazgbxsy1b/Casi%20d%27uso.PNG?dl=0) per visualizzare il diagramma.
 
-Clicca [qui](https://www.dropbox.com/s/3vp8t9qirazcwv9/casi%20d%27uso%20basile.docx?dl=0) per visualizzare la spiegazione.
+Clicca [qui](https://www.dropbox.com/s/c01mm2p5bz1mcji/casi%20d%27uso.docx?dl=0) per visualizzare la spiegazione.
 
 #   - Diagramma er:
 Clicca [qui](https://www.dropbox.com/s/ublrdf1emwvcu9t/DiagrammaER.jpg?dl=0) per visualizzare il diagramma.
