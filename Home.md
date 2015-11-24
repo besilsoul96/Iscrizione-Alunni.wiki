@@ -18,12 +18,12 @@ Clicca [qui](https://www.dropbox.com/s/topbolazgbxsy1b/Casi%20d%27uso.PNG?dl=0) 
 Clicca [qui](https://www.dropbox.com/s/c01mm2p5bz1mcji/casi%20d%27uso.docx?dl=0) per visualizzare la spiegazione.
 
 #   - Diagramma er:
-Clicca [qui](https://www.dropbox.com/s/ublrdf1emwvcu9t/DiagrammaER.jpg?dl=0) per visualizzare il diagramma.
+Clicca [qui](https://www.dropbox.com/s/i1rs1u6cjdv2diw/SchemaER.jpg?dl=0) per visualizzare il diagramma.
 
 #   - Abbozzo interfaccia:
 Clicca [qui](https://www.dropbox.com/s/sqjx0kg8ryurm1o/Senza%20nome%201.pdf?dl=0) per visualizzare la probabile interfaccia.
 
-Clicca [qui](https://www.dropbox.com/s/1ypui6tvbzl0owp/schematico.jpg?dl=0) per visualizzare le probabili classi(da rifinire con attributi e metodi).
+Clicca [qui](https://www.dropbox.com/s/rjngv3tkcpg6x3k/ClassiUML.PNG?dl=0) per visualizzare le probabili classi(da rifinire con attributi e metodi).
 
 #   - Identificazione attività:
 
