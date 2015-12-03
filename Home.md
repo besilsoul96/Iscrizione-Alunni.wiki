@@ -20,8 +20,8 @@ Clicca [qui](https://www.dropbox.com/s/jaj58la3pbcuno0/Casi%20d%27uso.docx?dl=0)
 #   - Diagramma er:
 Clicca [qui](https://www.dropbox.com/s/i1rs1u6cjdv2diw/SchemaER.jpg?dl=0) per visualizzare il diagramma.
 
-#   - Abbozzo interfaccia:
-Clicca [qui]() per visualizzare la probabile interfaccia.(non ancora disponibile)
+#   -  interfaccia:
+Clicca [qui](https://www.dropbox.com/s/l2751l0uygvmrxv/Interfaccia%20grafica.doc?dl=0) per visualizzare la descrizione  dell'interfaccia.
 
 Clicca [qui](https://www.dropbox.com/s/rjngv3tkcpg6x3k/ClassiUML.PNG?dl=0) per visualizzare le probabili classi(da rifinire con attributi e metodi).
 
