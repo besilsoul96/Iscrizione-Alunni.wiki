@@ -26,9 +26,11 @@ Clicca [qui](https://www.dropbox.com/s/l2751l0uygvmrxv/Interfaccia%20grafica.doc
 Clicca [qui](https://www.dropbox.com/s/rjngv3tkcpg6x3k/ClassiUML.PNG?dl=0) per visualizzare le probabili classi(da rifinire con attributi e metodi).
 
 #   - Identificazione attività:
-WBS - Clicca [qui](https://www.dropbox.com/s/xpkhrflbqs480x0/WBS.xls?dl=0)
-Tempistiche - Clicca [qui](https://www.dropbox.com/s/65totp1vsy5xu8k/Tempistiche.xls?dl=0)
-Matrice responsabilità - Clicca [qui](https://www.dropbox.com/s/a73bkadn1fimk69/Matrice%20responsabilit%C3%A0%202.0.xls?dl=0)
+WBS - Clicca [qui](https://www.dropbox.com/s/xpkhrflbqs480x0/WBS.xls?dl=0).
+
+Tempistiche - Clicca [qui](https://www.dropbox.com/s/65totp1vsy5xu8k/Tempistiche.xls?dl=0).
+
+Matrice responsabilità - Clicca [qui](https://www.dropbox.com/s/a73bkadn1fimk69/Matrice%20responsabilit%C3%A0%202.0.xls?dl=0).
 
 ---
 
